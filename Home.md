@@ -1,4 +1,7 @@
-Welcome to the cakephp-sandbox wiki!
+## Setup/Installation
+Please see README.md and SETUP.md
+
+## More
 
 * [Ideas-Todos-CakePHP-2.x](https://github.com/dereuromark/cakephp-sandbox/wiki/Ideas-Todos-CakePHP-2.x)
 * [Ideas-Todos-CakePHP-3.x](https://github.com/dereuromark/cakephp-sandbox/wiki/Ideas-Todos-for-Cake3.x)
